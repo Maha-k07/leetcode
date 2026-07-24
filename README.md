@@ -50,6 +50,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0046-permutations](https://github.com/Maha-k07/leetcode/tree/main/0046-permutations/) | Medium |
+| [0049-group-anagrams](https://github.com/Maha-k07/leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0054-spiral-matrix](https://github.com/Maha-k07/leetcode/tree/main/0054-spiral-matrix/) | Medium |
 | [0136-single-number](https://github.com/Maha-k07/leetcode/tree/main/0136-single-number/) | Easy |
 | [0867-transpose-matrix](https://github.com/Maha-k07/leetcode/tree/main/0867-transpose-matrix/) | Easy |
@@ -77,5 +78,14 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/Maha-k07/leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0125-valid-palindrome](https://github.com/Maha-k07/leetcode/tree/main/0125-valid-palindrome/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0049-group-anagrams](https://github.com/Maha-k07/leetcode/tree/main/0049-group-anagrams/) | Medium |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0049-group-anagrams](https://github.com/Maha-k07/leetcode/tree/main/0049-group-anagrams/) | Medium |
 <!---LeetCode Topics End-->
