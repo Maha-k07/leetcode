@@ -45,6 +45,7 @@
 | [0258-add-digits](https://github.com/Maha-k07/leetcode/tree/main/0258-add-digits/) | Easy |
 | [0867-transpose-matrix](https://github.com/Maha-k07/leetcode/tree/main/0867-transpose-matrix/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/Maha-k07/leetcode/tree/main/1688-count-of-matches-in-tournament/) | Easy |
+| [1929-concatenation-of-array](https://github.com/Maha-k07/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -58,6 +59,7 @@
 | [0059-spiral-matrix-ii](https://github.com/Maha-k07/leetcode/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0136-single-number](https://github.com/Maha-k07/leetcode/tree/main/0136-single-number/) | Easy |
 | [0867-transpose-matrix](https://github.com/Maha-k07/leetcode/tree/main/0867-transpose-matrix/) | Easy |
+| [1929-concatenation-of-array](https://github.com/Maha-k07/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
