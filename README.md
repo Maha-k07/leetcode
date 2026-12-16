@@ -88,6 +88,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/Maha-k07/leetcode/tree/main/0049-group-anagrams/) | Medium |
+| [0058-length-of-last-word](https://github.com/Maha-k07/leetcode/tree/main/0058-length-of-last-word/) | Easy |
 | [0125-valid-palindrome](https://github.com/Maha-k07/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
